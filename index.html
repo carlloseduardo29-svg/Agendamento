@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8f3">
+  <meta name="description" content="Agende banho, tosa ou vacinação para seu pet com praticidade.">
+  <title>Agende um cuidado | Pata & Companhia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Pata e Companhia, início">
+      <span class="brand-mark" aria-hidden="true">🐾</span>
+      <span>Pata <i>&</i> Companhia</span>
+    </a>
+    <a class="header-help" href="tel:+551130304040"><span class="help-dot"></span> Precisa de ajuda? <strong>(11) 3030-4040</strong></a>
+  </header>
+
+  <main id="inicio">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <span class="eyebrow"><span aria-hidden="true">✳</span> Cuidado de verdade, sem complicação</span>
+        <h1 id="hero-title">Um carinho a mais<br>na rotina do seu <em>pet.</em></h1>
+        <p>Escolha o cuidado, encontre um horário e deixe o resto com a gente.</p>
+        <div class="hero-proof"><span class="proof-icon" aria-hidden="true">♡</span><span><strong>Seu pet em boas mãos</strong><br><small>Uma equipe que cuida como família.</small></span></div>
+      </div>
+      <div class="hero-art" aria-label="Ilustração de um cachorro feliz">
+        <div class="sun"></div><div class="art-blob"></div>
+        <div class="art-note"><span>✦</span> Mais saúde, mais alegria</div>
+        <svg class="dog" viewBox="0 0 360 350" role="img" aria-label="Cachorrinho caramelo sentado">
+          <ellipse cx="182" cy="318" rx="117" ry="14" fill="#d9dfca"/>
+          <path d="M89 161c-28-26-44-81-24-93 27-16 59 17 72 60M269 161c29-27 43-79 23-92-25-16-58 18-71 59" fill="#a95834" stroke="#814128" stroke-width="5" stroke-linecap="round"/>
+          <path d="M106 164c0-68 31-114 77-114s77 46 77 114v82c0 37-31 63-77 63s-77-26-77-63z" fill="#d98a56"/>
+          <path d="M127 197c0-34 22-56 56-56s56 22 56 56v47c0 27-24 44-56 44s-56-17-56-44z" fill="#f4d6ad"/>
+          <ellipse cx="145" cy="171" rx="7" ry="9" fill="#392a27"/><ellipse cx="221" cy="171" rx="7" ry="9" fill="#392a27"/>
+          <ellipse cx="182" cy="203" rx="13" ry="9" fill="#392a27"/><path d="M171 215q11 13 22 0" fill="none" stroke="#392a27" stroke-width="4" stroke-linecap="round"/>
+          <path d="M130 283c-16 1-27 10-26 21s17 12 39 8M235 283c16 1 27 10 26 21s-17 12-39 8" fill="#c87949"/>
+          <path d="M163 82q19-15 38 0" fill="none" stroke="#e9a370" stroke-width="8" stroke-linecap="round"/>
+          <path d="M182 257c-3 25 1 42 14 47" fill="none" stroke="#e9a370" stroke-width="5" stroke-linecap="round"/>
+          <path d="M178 254h8v18h-8z" fill="#eea63e"/><circle cx="182" cy="279" r="7" fill="#eea63e"/>
+        </svg>
+        <span class="sparkle sparkle-one">✳</span><span class="sparkle sparkle-two">✦</span>
+      </div>
+    </section>
+
+    <section class="booking-wrap" aria-labelledby="booking-title">
+      <div class="booking-card">
+        <div class="card-heading">
+          <div class="step-icon" aria-hidden="true">01</div>
+          <div><span class="section-kicker">AGENDAMENTO ONLINE</span><h2 id="booking-title">Vamos marcar um cuidado?</h2><p>É rapidinho. Preencha os dados abaixo.</p></div>
+        </div>
+        <form id="booking-form">
+          <div class="field-grid">
+            <div class="field"><label for="tutor">Seu nome</label><div class="input-wrap"><span class="input-icon" aria-hidden="true">♙</span><input id="tutor" name="tutor" autocomplete="name" placeholder="Como podemos te chamar?" required maxlength="80"></div></div>
+            <div class="field"><label for="animal">Qual é o animal?</label><div class="input-wrap"><span class="input-icon" aria-hidden="true">♡</span><select id="animal" name="animal" required><option value="" disabled selected>Escolha o animal</option><option value="Cachorro">Cachorro</option><option value="Gato">Gato</option><option value="Outro">Outro</option></select></div></div>
+            <div class="field"><label for="pet">Qual é o nome do animal?</label><div class="input-wrap"><span class="input-icon" aria-hidden="true">♡</span><input id="pet" name="pet" placeholder="Nome do seu pet" required maxlength="50"></div></div>
+            <div class="field"><label for="breed">Qual é a raça? <span class="optional">(se tiver)</span></label><div class="input-wrap"><span class="input-icon" aria-hidden="true">✳</span><input id="breed" name="breed" placeholder="Informe a raça (opcional)" maxlength="50"></div></div>
+            <div class="field"><label for="service">Qual cuidado ele precisa?</label><div class="input-wrap"><span class="input-icon" aria-hidden="true">✳</span><select id="service" name="service" required><option value="" disabled selected>Escolha um serviço</option><option>Banho</option><option>Tosa</option><option>Vacinação</option></select><span class="select-arrow" aria-hidden="true">⌄</span></div></div>
+            <div class="field"><label for="date">Melhor dia</label><div class="input-wrap"><span class="input-icon" aria-hidden="true">▦</span><input id="date" name="date" type="date" required><span class="select-arrow" aria-hidden="true">⌄</span></div></div>
+            <div class="field field-time"><label for="time">Horário disponível</label><div class="input-wrap"><span class="input-icon" aria-hidden="true">◷</span><select id="time" name="time" required disabled><option value="" selected>Escolha um dia primeiro</option></select><span class="select-arrow" aria-hidden="true">⌄</span></div></div>
+          </div>
+          <div class="form-footer"><p><span aria-hidden="true">🔒</span> Seus dados são usados apenas para este agendamento.</p><button class="submit-button" type="submit">Confirmar agendamento <span aria-hidden="true">→</span></button></div>
+          <div id="form-message" class="form-message" role="alert" aria-live="polite"></div>
+        </form>
+      </div>
+      <aside class="side-note"><span class="note-icon" aria-hidden="true">☀</span><div><strong>Um cuidado de cada vez</strong><p>Atendimento com hora marcada, para seu pet receber toda a atenção que merece.</p></div></aside>
+    </section>
+
+    <section id="confirmation" class="confirmation" hidden aria-live="polite" aria-labelledby="confirmation-title">
+      <div class="confirmation-card"><div class="success-mark" aria-hidden="true">✓</div><span class="section-kicker">TUDO CERTO!</span><h2 id="confirmation-title">Agendamento confirmado.</h2><p class="confirm-intro">Pronto! Confira os detalhes do cuidado do seu pet:</p><dl id="summary" class="summary"></dl><div class="confirm-footer"><p>Estamos esperando vocês com muito carinho <span aria-hidden="true">♡</span></p><button id="new-booking" type="button" class="text-button">Fazer outro agendamento</button></div></div>
+    </section>
+  </main>
+  <footer><span>🐾</span> Pata & Companhia <i>·</i> Cuidar faz bem.</footer>
+  <script src="app.js"></script>
+</body>
+</html>
